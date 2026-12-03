@@ -6,11 +6,11 @@
 
 ## Next Step
 
-审查并推送已验证的开发基线，核对远端和 Actions 关闭状态。
+本轮已完成。后续进入模型配置、任务执行与专业工具工作流的独立里程碑。
 
 ## Current Phase
 
-Phase 5
+Complete
 
 ## Phases
 
@@ -46,9 +46,9 @@ Phase 5
 ### Phase 5: 发布开发基线与交接
 
 - [x] 更新中文 README、选型与开发说明
-- [ ] 审查待提交内容与凭据
-- [ ] 推送可复现开发基线并核对远端状态
-- **Status:** in_progress
+- [x] 审查待提交内容与凭据
+- [x] 推送可复现开发基线并核对远端状态
+- **Status:** complete
 
 ## Decisions
 

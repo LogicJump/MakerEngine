@@ -43,3 +43,11 @@
 - EDA 原生 MCP stdio：发现 lceda-pro.help、lceda-pro.discover、lceda-pro.call 三个入口；只读取元数据，未执行设计命令。
 - GitHub Actions：仓库层禁用，无工作流文件，不运行 CI；所有质量检查在本地完成。
 - 当前不含模型调用、EDA/CAD 设计执行、设备烧录或仪器控制。
+
+## 本轮交接
+
+- 开发基线提交 d4ac34b 已推送，远端 main SHA 已核对一致。
+- 公开仓库：https://github.com/LogicJump/MakerEngine；远端 isPrivate=false。
+- 推送后再次读取 GitHub Actions 设置，enabled=false；没有提交任何 workflow。
+- 本轮完成技术选型、依赖环境、桌面骨架、MCP 与 EDA 只读预检和本地质量门禁。
+- 后续独立里程碑：模型供应商配置、持续任务与工具权限、MCP 服务管理、EDA—代码—结构真实工程案例。当前不宣称这些功能已完成。
