@@ -1,0 +1,32 @@
+{
+  "name": "makerengine",
+  "version": "0.1.0",
+  "private": true,
+  "description": "造物引擎 · MakerEngine — 通用嵌入式产品研发 Agent 工作台",
+  "license": "MIT",
+  "packageManager": "pnpm@10.33.4",
+  "engines": {
+    "node": ">=24.15.0 <25",
+    "pnpm": ">=10.33.4 <11"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @makerengine/desktop dev",
+    "build": "pnpm --filter @makerengine/desktop build",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "biome check .",
+    "format": "biome check --write .",
+    "test": "vitest run",
+    "test:desktop": "pnpm build && node --test tests/desktop.smoke.mjs",
+    "check": "pnpm lint && pnpm typecheck && pnpm test && pnpm build",
+    "env:check": "node scripts/doctor.mjs",
+    "eda:check": "node scripts/eda-check.mjs"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.10",
+    "@types/node": "24.10.1",
+    "playwright": "1.65.2",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  },
+  "type": "module"
+}
